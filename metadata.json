@@ -1,0 +1,5 @@
+{
+  "name": "Rocket League Automation",
+  "description": "An autonomous tactical droid for Rocket League. Operates in online or offline mode to execute commands for stats, training, and matchmaking.",
+  "requestFramePermissions": []
+}
